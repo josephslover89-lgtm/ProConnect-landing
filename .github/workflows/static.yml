@@ -1,0 +1,106 @@
+# Simple workflow for deploying static content to GitHub Pages
+name: Deploy static content to Pages
+
+on:
+  # Runs on pushes targeting the default branch
+  push:
+    branches: ["main"]
+
+  # Allows you to run this workflow manually from the Actions tab
+  workflow_dispatch:
+
+# Sets permissions of the GITHUB_TOKEN to allow deployment to GitHub Pages
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# Allow only one concurrent deployment, skipping runs queued Here’s a ready-to-launch ProConnect website package structure. I will provide all main files inline so you can copy/upload them directly.
+
+
+---
+
+1️⃣ index.html
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ProConnect — Empowering America’s Skilled Trades</title>
+<meta name="description" content="ProConnect helps electricians, plumbers, carpenters, HVAC pros, and more find jobs, network, and grow their skills.">
+<meta name="keywords" content="skilled trades, electrician, plumber, carpenter, HVAC, job matching, networking, trade community">
+<meta name="robots" content="index, follow">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "ProConnect",
+  "url": "https://www.proconnect.com",
+  "logo": "assets/logo.png",
+  "sameAs": ["https://www.linkedin.com/company/proconnect","https://twitter.com/proconnect"]
+}
+</script>
+</head>
+<body>
+<header>
+  <h1>ProConnect</h1>
+  <p>Connecting America’s skilled tradespeople, helping them grow, get hired, and thrive.</p>
+  <a href="#signup" class="btn">Join the Pilot</a>
+</header>
+<section class="fade-in">
+  <h2>The Problem</h2>
+  <ul>
+    <li>Build real networks</li>
+    <li>Find jobs</li>
+    <li>Improve business skills</li>
+  </ul>
+</section>
+<section class="fade-in">
+  <h2>The Solution</h2>
+  <div class="features">
+    <div class="feature-card">👤<h3>Verified Profiles</h3><p>Showcase your skills and completed projects with credibility.</p></div>
+    <div class="feature-card">🔗<h3>Job Matching</h3><p>Get matched with local and national opportunities that fit your expertise.</p></div>
+    <div class="feature-card">🛠️<h3>Pro Tools</h3><p>Improve communication, quoting, and client networking easily.</p></div>
+    <div class="feature-card">📈<h3>Learning Hub</h3><p>Access business and soft skills training to boost your earning potential.</p></div>
+  </div>
+</section>
+<section id="jobMatchDemo" class="fade-in">
+  <h2>Try Job Matching</h2>
+  <select id="tradeFilter">
+    <option value="all">All Trades</option>
+    <option value="electrician">Electrician</option>
+    <option value="plumber">Plumber</option>
+    <option value="carpenter">Carpenter</option>
+    <option value="hvac">HVAC</option>
+  </select>
+  <select id="locationFilter">
+    <option value="all">All Locations</option>
+    <option value="newyork">New York</option>
+    <option value="california">California</option>
+    <option value="texas">Texas</option>
+    <option value="florida">Florida</option>
+  </select>
+  <div id="jobList"></div>
+</section>
+<section class="fade-in testimonials">
+  <h2>Testimonials</h2>
+  <div class="testimonial-card"><p>“ProConnect helped me find consistent work and connect with other professionals in my field.”</p><h4>- Alex, Electrician</h4></div>
+  <div class="testimonial-card"><p>“The tools for quoting and client management have saved me hours every week!”</p><h4>- Maria, Plumber</h4></div>
+  <div class="testimonial-card"><p>“I learned essential business skills that increased my income by 20%.”</p><h4>- Jamal, HVAC Specialist</h4></div>
+</section>
+<section class="fade-in newsletter">
+  <h2>Stay Updated</h2>
+  <form action="mailto:info@proconnect.com" method="post" enctype="text/plain">
+    <input type="email" name="email" placeholder="Your email address" required />
+    <button type="submit" class="btn">Subscribe</button>
+  </form>
+</section>
+<section id="signup" class="fade-in">
+  <h2>Join the ProConnect Community</h2>
+  <a href="mailto:info@proconnect.com" class="btn">Sign Up / Contact Us</a>
+</section>
+<footer>
+  <p>&copy; 2025 ProConnect</p>
+
